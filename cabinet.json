@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-tidejack-090a988b",
+  "title": "TIDEJACK",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-tidejack-090a988b-a.gbc",
+      "sha256": "090a988be0194e83282ac698a100dbd459f550b1b07c8e0db8497d2bd963b345",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Side-scrolling space shooter"
+  ],
+  "description": "Steal a gold ring as it reaches your nose. The armor changes lanes. Carry the ring to line up a piercing blast, then hit back to upgrade your guns.",
+  "controls": [
+    "D-pad to fly. Hold A to shoot drones. Dodge red shots.",
+    "Tap B near a gold ring. A missed catch needs time to recharge.",
+    "Move until ON TARGET, then tap B again to break armor.",
+    "Catch farther right for 50% more return points. Two hits repair a heart.",
+    "Start launches, pauses or retries the reef. Select retires while paused."
+  ],
+  "instructions": "Break two wardens and a boss on each of three reefs. Chain returns for a high score.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/tidejack",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
